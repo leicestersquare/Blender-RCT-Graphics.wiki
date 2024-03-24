@@ -5,7 +5,7 @@ To create a park object with the Blender RCT-Graphics-Helper v0.4.6. add-on, you
 The pipeline is based on the idea that each scenery object is created in its own `.blend` file.
 The `.blend` file needs to be saved at least once for you to be able to create a useful output.
 
-When rendering, the directory containing your `.blend' file will be used as the default output path for your render results. 
+When rendering, the directory containing your `.blend` file will be used as the default output path for your render results. 
 Therefore, to avoid conflicts with other objects, you should always create a separate project directory for each scenery object.
 It is possible to store incremental versions of your object in this directory.
 
