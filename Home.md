@@ -5,4 +5,4 @@ You can find the official wiki [here](https://github.com/oli414/Blender-RCT-Grap
 
 ## Content
 
-[Setting up the folder structure](https://github.com/leicestersquare/Blender-RCT-Graphics/wiki#folder-structure)
+[Setting up the folder structure](https://github.com/leicestersquare/Blender-RCT-Graphics/wiki/Folder-structure)
